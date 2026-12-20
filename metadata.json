@@ -1,0 +1,6 @@
+{
+  "name": "Pahunch Gaye?",
+  "description": "Live fog-safety journey tracking with real GPS, weather visibility monitoring, interactive OSM route map, offline buffering, geofenced arrival, and automated guardian alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

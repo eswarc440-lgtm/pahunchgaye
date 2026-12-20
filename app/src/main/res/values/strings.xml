@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Pahunch Gaye?</string>
+    <string name="tab_journey">Journey</string>
+    <string name="tab_history">History</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tagline">Fog-Safety Live Tracker</string>
+    <string name="label_your_name">Your name</string>
+    <string name="label_your_email">Your email</string>
+    <string name="label_contact_name">Guardian name</string>
+    <string name="label_contact_email">Trusted contact email</string>
+    <string name="label_contact_phone">Trusted contact phone (SMS)</string>
+    <string name="label_origin">Starting village or town</string>
+    <string name="label_destination">Destination village or town</string>
+    <string name="label_eta_minutes">Estimated travel time (minutes)</string>
+    <string name="hint_origin_gps">Leave blank to auto-detect GPS</string>
+    <string name="label_share_live_gps">Share live GPS &amp; track route on map</string>
+    <string name="label_demo_mode">Demo mode (1 min = 1 sec, min 60s)</string>
+    <string name="btn_start_trip">Start Monitored Trip</string>
+    <string name="btn_pahunch_gaye">Pahunch gaye!</string>
+    <string name="btn_sync_gps">Sync GPS</string>
+    <string name="btn_copy_link">Copy live map link</string>
+    <string name="btn_share_guardian">Share with Guardian</string>
+    <string name="btn_cancel_trip">Cancel &amp; start new trip</string>
+    <string name="btn_send_alert_email">Send Alert Email</string>
+    <string name="btn_send_alert_sms">Send Alert SMS</string>
+    <string name="notif_channel_alerts">Safety Escalation Alerts</string>
+    <string name="notif_channel_status">Journey Status Updates</string>
+</resources>
